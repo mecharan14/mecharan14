@@ -6,7 +6,7 @@ I like taking systems from "prototype" to "production": performance rewrites, sy
 
 **Currently:** Senior Software Engineer @ [Kanerika Inc.](https://kanerika.com) · Hyderabad, India
 
-**Reach me:** [suryacharan.xyz](https://suryacharan.xyz) · [LinkedIn](https://linkedin.com/in/amthecharan)
+**Reach me:** [suryacharan.xyz](https://suryacharan.xyz) · [LinkedIn](https://linkedin.com/in/isuryacharan)
 
 ---
 
@@ -38,4 +38,4 @@ I maintain these in my spare time and I'm always open to issues, PRs, and design
 
 #### Let's collaborate
 
-Open to: open-source contributions, side-project collabs, and interesting full-time / freelance opportunities in full-stack or AI engineering. Best way to reach me is [LinkedIn](https://linkedin.com/in/amthecharan).
+Open to: open-source contributions, side-project collabs, and interesting full-time / freelance opportunities in full-stack or AI engineering. Best way to reach me is [LinkedIn](https://linkedin.com/in/isuryacharan).
