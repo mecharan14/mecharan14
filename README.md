@@ -13,7 +13,7 @@ I like taking systems from "prototype" to "production": performance rewrites, sy
 #### Building
 
 - **CSVIZ** — AI-powered CSV analysis tool with natural-language querying. Live product with 600+ active users and 30 registered users, 500+ AI-generated reports created. Next.js 19 / FastAPI / Supabase / OpenAI. *(Currently private)*
-- **[renderly](https://github.com/mecharan14/renderly)** *(WIP)* — Open-source, AI-native video editor with GPU-accelerated rendering (WebGPU/WGSL), Rust core, TypeScript UI.
+- **[Renderly](https://github.com/mecharan14/renderly)** *(WIP)* — Open-source, AI-native video editor with GPU-accelerated rendering (WebGPU/WGSL), Rust core, TypeScript UI.
 
 #### Open source
 
